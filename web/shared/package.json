@@ -1,0 +1,13 @@
+{
+  "name": "@osc-hub/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "i18next": "^24.2.0",
+    "react-i18next": "^15.4.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

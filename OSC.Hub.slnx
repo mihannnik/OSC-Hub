@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OSC.Hub.Abstractions/OSC.Hub.Abstractions.csproj" />
+    <Project Path="src/OSC.Hub.Core/OSC.Hub.Core.csproj" />
+    <Project Path="src/OSC.Hub.Host/OSC.Hub.Host.csproj" />
+    <Project Path="src/OSC.Hub.Launcher/OSC.Hub.Launcher.csproj" />
+    <Project Path="src/OSC.Hub.SignTool/OSC.Hub.SignTool.csproj" />
+  </Folder>
+</Solution>

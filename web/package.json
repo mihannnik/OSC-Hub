@@ -1,0 +1,9 @@
+{
+  "name": "osc-hub-web",
+  "private": true,
+  "workspaces": ["shell", "shared"],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "build:shell": "npm run build -w shell"
+  }
+}
